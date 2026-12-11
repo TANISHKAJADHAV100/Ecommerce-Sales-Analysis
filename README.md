@@ -389,15 +389,13 @@ Potential enhancements include:
 
 ## 👨‍💻 Author
 
-**Chirag Sood**
+**Tanishka Jadhav**
 
-B.E. Computer Science
+B.Tech Computer Science
 
-Thapar Institute of Engineering & Technology
+Deogiri Institute of Engineering and Management Studies
 
-**GitHub:** [itzchirag00](https://github.com/itzchirag00)
 
-**LinkedIn:** [Chirag Sood](https://linkedin.com/in/chiragsood07)
 
 ---
 
