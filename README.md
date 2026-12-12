@@ -312,47 +312,6 @@ ecommerce-sales-customer-analytics/
 
 ---
 
-## ⚙️ How to Run the Project
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/itzchirag00/ecommerce-sales-customer-analytics.git
-cd ecommerce-sales-customer-analytics
-```
-
-### 2. Create the Database
-
-Open `schema.sql` in MySQL Workbench and execute it.
-
-This creates the `ecommerce_analytics` database and the `orders` table.
-
-### 3. Load the Dataset
-
-Import `ecommerce_orders.csv` into the `orders` table.
-
-### 4. Run SQL Analysis
-
-Open `analysis_queries.sql` and execute the queries in MySQL Workbench.
-
-The queries generate:
-
-- Sales KPIs
-- Category analysis
-- Regional analysis
-- Product rankings
-- Customer rankings
-- Customer segmentation
-- Monthly trends
-- Revenue contribution
-- Window-function analysis
-
-### 5. Open the Excel Dashboard
-
-Open `ecommerce_dashboard.xlsx` to explore the dashboard and supporting analysis sheets.
-
----
-
 ## 📚 Key Learning Outcomes
 
 Through this project, I gained hands-on experience in:
